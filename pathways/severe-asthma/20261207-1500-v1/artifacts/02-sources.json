@@ -1,0 +1,24 @@
+{
+  "topic": "Severe asthma",
+  "version": "20261207-1500-v1",
+  "local_sources": [
+    {
+      "title": "Severe asthma DG RefHelp v2",
+      "file": "Severe asthma DG RefHelp v2.docx",
+      "use": "Primary source for criteria, thresholds, optimisation steps and baseline investigations"
+    }
+  ],
+  "national_sources": [
+    {
+      "title": "Asthma: diagnosis, monitoring and chronic asthma management (SIGN 245 / NICE NG245)",
+      "organisation": "BTS/NICE/SIGN",
+      "date": "2024-11",
+      "url": "https://www.sign.ac.uk/our-guidelines/asthma-diagnosis-monitoring-and-chronic-asthma-management/"
+    },
+    {
+      "title": "Severe asthma",
+      "organisation": "Right Decisions (national)",
+      "url": "TO CONFIRM"
+    }
+  ]
+}
